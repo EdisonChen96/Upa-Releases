@@ -1,0 +1,13 @@
+Upa
+
+Upa is a modified work based on DotCraft by DotHarness and contributors.
+The original project is available at https://github.com/DotHarness/dotcraft
+and is licensed under the Apache License, Version 2.0 (see LICENSE).
+The original authors retain their respective rights. No endorsement is implied.
+
+Modified for Upa beginning on 2026-12-17. Changes include the product
+identity, runtime, clients, SDK, protocol, extensions, service integration,
+packaging and update distribution. Selected subsequent upstream fixes
+have been adapted for Upa.
+
+See THIRD_PARTY_NOTICES.txt for additional attributions and license texts.
