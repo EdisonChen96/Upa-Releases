@@ -1,10 +1,14 @@
-Upa / JiaoXianHarness 0.5.0
+Upa / JiaoXianHarness 0.6.0
 This distribution is a modified work based on DotCraft by DotHarness and contributors.
 Upstream: https://github.com/DotHarness/dotcraft
 Source revision: f165e3cad49e33644c2f6f74d37b1fddb37f7368 (main, 2026-12-17)
 Base of the local product changes: aeea4d92746cb7c9651390f4db7f160e69e44951 (v0.20.0)
 Original work licensed under the Apache License, Version 2.0; see LICENSE.
 The original authors retain their respective rights. No endorsement is implied.
+
+The bundled Antigravity plugin, desktop module and tests are adapted from
+DotHarness Antigravity 0.7.2 (Apache-2.0), commit 5db2d5e60573959ae1633ae4c8cfe8fda832a1c4.
+See THIRD_PARTY_NOTICES.txt and LICENSE.
 
 Modified for Upa on 2026-12-17. The source tree incorporates local product changes
 and renames the runtime, client, SDK, protocol, extension paths and build identities.
@@ -13,5 +17,6 @@ from the source distribution. Source provenance is historical, not an update fee
 Upa 0.5.0 adapts local HTML previews and model setup from DotCraft commits
 a0494ca6, 4433d46a and 5bb0b38e. Upa isolates external previews, checks changes
 to model endpoints and preserves existing provider configuration.
-Selected changes and fixes are recorded in ROADMAP.md.
+Upa 0.5.3 adds direct phone connections. The native component uses WireGuard,
+gVisor and Tailscale STUN. The packages include upa-direct-NOTICE.txt.
 Third-party notices and licenses remain with their respective components.
