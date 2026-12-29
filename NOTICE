@@ -1,4 +1,4 @@
-Upa / JiaoXianHarness 0.6.2 (Windows), 0.6.0 (Android)
+Upa / JiaoXianHarness 0.7.0
 This distribution is a modified work based on DotCraft by DotHarness and contributors.
 Upstream: https://github.com/DotHarness/dotcraft
 Source revision: f165e3cad49e33644c2f6f74d37b1fddb37f7368 (main, 2026-12-17)
@@ -19,4 +19,8 @@ a0494ca6, 4433d46a and 5bb0b38e. Upa isolates external previews, checks changes
 to model endpoints and preserves existing provider configuration.
 Upa 0.5.3 adds direct phone connections. The native component uses WireGuard,
 gVisor and Tailscale STUN. The packages include upa-direct-NOTICE.txt.
+Upa 0.7.0 adapts the DotCraft Token HUD, cross-project chat references,
+memory journal, browser tab mentions, Android notices and keyboard handling.
+The reference revisions include 823357cab98625806375ec34f1dcb7021f18c6de
+and dfc2bc5f798f3b7fc5861528d816a4b9ab6f1981 from DotHarness/dotcraft.
 Third-party notices and licenses remain with their respective components.
