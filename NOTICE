@@ -1,4 +1,4 @@
-Upa / JiaoXianHarness 0.7.0
+Upa / JiaoXianHarness 0.8.0
 This distribution is a modified work based on DotCraft by DotHarness and contributors.
 Upstream: https://github.com/DotHarness/dotcraft
 Source revision: f165e3cad49e33644c2f6f74d37b1fddb37f7368 (main, 2026-12-17)
@@ -6,7 +6,7 @@ Base of the local product changes: aeea4d92746cb7c9651390f4db7f160e69e44951 (v0.
 Original work licensed under the Apache License, Version 2.0; see LICENSE.
 The original authors retain their respective rights. No endorsement is implied.
 
-The bundled Antigravity plugin, desktop module and tests are adapted from
+The bundled Antigravity plugin and desktop module are adapted from
 DotHarness Antigravity 0.7.2 (Apache-2.0), commit 5db2d5e60573959ae1633ae4c8cfe8fda832a1c4.
 See THIRD_PARTY_NOTICES.txt and LICENSE.
 
@@ -23,4 +23,19 @@ Upa 0.7.0 adapts the DotCraft Token HUD, cross-project chat references,
 memory journal, browser tab mentions, Android notices and keyboard handling.
 The reference revisions include 823357cab98625806375ec34f1dcb7021f18c6de
 and dfc2bc5f798f3b7fc5861528d816a4b9ab6f1981 from DotHarness/dotcraft.
+Upa 0.7.1 adapts linked-chat follow-up guidance from DotCraft 3c10b2b0.
+Upa 0.7.2 adapts mobile layout changes from DotCraft 2833b928.
+Upa 0.7.x adapts Conductor and Spaces from DotCraft v0.27.0
+(aa758bbb3ffa376207708b01beb7161cc656cdbd), using Upa storage and permissions.
+Upa 0.7.9 adds offline speech recognition with sherpa-onnx (Apache-2.0)
+and ONNX Runtime (MIT). The separate on-demand model download includes
+SenseVoiceSmall by the FunAudioLLM team at Alibaba (FunASR Model License)
+https://huggingface.co/FunAudioLLM/SenseVoiceSmall
+converted by the sherpa-onnx project, and Silero VAD by Silero Team (MIT)
+https://github.com/snakers4/silero-vad.
+Upa 0.8.0 brings collaboration spaces to Windows and lets paired Android
+phones use the computer's local dictation service.
+Upa 0.8.0 also adapts history, transcript, renderer, remote plugin and
+resource improvements and feature guides from DotHarness/dotcraft through
+6fd360c410ad3565ac1657404af643c3bc6dd066, under Apache-2.0.
 Third-party notices and licenses remain with their respective components.
